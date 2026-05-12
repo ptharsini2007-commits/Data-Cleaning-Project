@@ -1,0 +1,21 @@
+Sales,Profit,Region,Category
+200,50,East,Technology
+150,40,West,Furniture
+300,80,South,Office Supplies
+250,60,North,Technology
+400,100,East,Furniture
+350,90,West,Technology
+500,120,South,Office Supplies
+450,110,North,Furniture
+600,150,East,Technology
+550,130,West,Office Supplies
+700,180,South,Furniture
+650,160,North,Technology
+800,200,East,Office Supplies
+750,190,West,Furniture
+900,220,South,Technology
+850,210,North,Office Supplies
+1000,250,East,Furniture
+950,230,West,Technology
+1100,270,South,Office Supplies
+1050,260,North,Furniture
